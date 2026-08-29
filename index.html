@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raed Adil | Indie Game Developer</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <!-- Sticky Navigation -->
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Raed Adil Home">RMA<span>.</span></a>
+
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Games</a>
+        <a href="#experience">Tech Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="header-cta" href="mailto:raed@example.com">
+        Get in touch <span>↗</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot"></span> Building Games in Unity & Godot · 2026
+          </p>
+          <p class="hero-kicker">Indie Game Developer</p>
+          <h1 id="hero-title">
+            <span class="hero-title-line">Crafting systems</span>
+            <span class="hero-title-line accent">& interactive worlds.</span>
+          </h1>
+          <p class="hero-intro">
+            I spent way too long tweaking with A* path finding until getting hit actually felt good...in a good way.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">
+              Play Demos <span>↓</span>
+            </a>
+            <a class="button button-quiet" href="#about">
+              My Workflow <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Dynamic Controls -->
+        <div class="hero-footer">
+          <p>Scroll to view projects <span class="scroll-line"></span></p>
+
+          <div class="hero-controls" aria-label="Hero slides">
+            <button class="hero-dot is-active" type="button" aria-label="Show project 1" aria-current="true"></button>
+            <button class="hero-dot" type="button" aria-label="Show project 2"></button>
+            <button class="hero-dot" type="button" aria-label="Show project 3"></button>
+          </div>
+
+          <p class="hero-count"><span>01</span> / 03</p>
+        </div>
+      </section>
+
+      <!-- 01 / About Section -->
+      <section class="intro-band" id="about">
+        <p class="section-label">01 / About</p>
+        <div>
+          <h2>Gameplay mechanics built with precision.</h2>
+          <p class="body-copy">
+            I’m Raed Adil, an independent game developer focused on action platformers and system-driven prototypes. From writing custom C# player controllers to designing shader graphs, I focus on mechanics that feel responsive and rewarding to play.
+          </p>
+          <a class="text-link" href="https://raed-sss.itch.io/" target="_blank" rel="noopener">
+            View Itch.io Profile <span>↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 02 / Projects Section -->
+      <section class="work-section" id="projects">
+        <div class="section-heading">
+          <p class="section-label">02 / Selected Games</p>
+          <p class="muted">Playable builds & engine prototypes</p>
+        </div>
+
+        <div class="project-list">
+          <!-- Project 1 -->
+          <article class="project project-dark project-photo-card">
+            <img src="res/PreLock.jpeg" alt="Pre Lock demo" loading="lazy">
+            <div class="project-overlay">
+              <p class="project-number">01</p>
+              <h3>Pre Lock<br><em>An Android security app.</em></h3>
+              <div class="tag-group">
+                <span class="tech-tag">Kotlin</span>
+                <span class="tech-tag">Jetpack Compose</span>
+                <span class="tech-tag">Encrypted Storage</span>
+              </div>
+            </div>
+            <a class="project-arrow" href="#contact" aria-label="Learn more about PreLock"></a>
+          </article>
+<!-- Project 3 -->
+<article class="project project-coral project-video-card">
+  <video class="project-bg-video" autoplay loop muted playsinline>
+    <source src="res/legends-arena-demo.mp4" type="video/mp4">
+  </video>
+  <div class="project-overlay"></div>
+
+  <div>
+    <p class="project-number">03</p>
+    <h3>Legends Arena<br><em>Turn-based tactical RPG.</em></h3>
+    <div class="tag-group">
+      <span class="tech-tag">Godot 4</span>
+      <span class="tech-tag">GDScript</span>
+      <span class="tech-tag">Itch.io</span>
+    </div>
+  </div>
+  <a class="project-arrow" href="https://raed-sss.itch.io/legends-arena" aria-label="View Demon Lord project">Play Demo ↗</a>
+</article>
+
+          <!-- Project 3 -->
+          <article class="project project-lime project-photo-card">
+            <img src="res/images.jpg" alt="Demon Lord demo" loading="lazy">
+            <div class="project-overlay">
+              <p class="project-number">03</p>
+              <h3>Demon Lord<br><em>Minecraft boss-fight mod.</em></h3>
+              <div class="tag-group">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Forge</span>
+                <span class="tech-tag">Geckolib</span>
+              </div>
+            </div>
+            <a class="project-arrow" href="#contact" aria-label="View Demon Lord project"></a>
+          </article>
+        </div>
+      </section>
+
+      <!-- 03 / Tech Stack & Capabilities -->
+      <section class="experience-section" id="experience">
+        <p class="section-label">03 / Tech Stack</p>
+        <div class="experience-grid">
+          <h2>Tools & core engine capabilities.</h2>
+          <div class="timeline">
+            <p>
+              <strong>Engines</strong> Godot 4 (GDScript) · Minecraft Forge · Android SDK<br>
+              <span>Production pipeline experience for 2D/3D games and apps.</span>
+            </p>
+            <p>
+              <strong>Gameplay</strong> Character Controllers · State Machines · AI Pathfinding<br>
+              <span>Focus on game feel, juice, and input latency optimization.</span>
+            </p>
+            <p>
+              <strong>Graphics & Tools</strong> Geckolib · Blender (Low Poly) · Git / LFS<br>
+              <span>Visual polish, stylized lighting, and source control management.</span>
+            </p>
+            <p>
+              <strong>Languages</strong> Kotlin · Java · GDScript · Python<br>
+              <span>Comfortable across mobile, engine scripting, and general tooling.</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 / Contact Section -->
+      <section class="contact-section" id="contact">
+        <p class="section-label">04 / Get In Touch</p>
+        <h2>Working on a game?<br><em>Let’s build together.</em></h2>
+        <a class="contact-email" href="mailto:raed@example.com">
+          raed4465@gmail.com <span>↗</span>
+        </a>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <span>© 2026 Raed Adil</span>
+      <span>Indie Game Developer</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+
+    <!-- Slide Carousel Script -->
+    <script>
+      const hero = document.querySelector('.hero');
+      const dots = [...document.querySelectorAll('.hero-dot')];
+      const titles = [
+        ['Making dreams', '& interactive worlds/with choices(escape reality rahhh)'],
+        ['Tight controls,', 'maybe...'],
+        ['From prototype', 'to full release....maybe x2']
+      ];
+      let activeSlide = 0;
+
+      function showSlide(index) {
+        activeSlide = index;
+        hero.dataset.slide = index;
+
+        document.querySelector('.hero-title-line').textContent = titles[index][0];
+        document.querySelector('.hero-title-line.accent').textContent = titles[index][1];
+        document.querySelector('.hero-count span').textContent = String(index + 1).padStart(2, '0');
+
+        dots.forEach((dot, dotIndex) => {
+          dot.classList.toggle('is-active', dotIndex === index);
+          dot.toggleAttribute('aria-current', dotIndex === index);
+        });
+      }
+
+      dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => showSlide(index));
+      });
+
+      setInterval(() => {
+        showSlide((activeSlide + 1) % titles.length);
+      }, 6000);
+
+      // Mobile nav toggle
+      const navToggle = document.querySelector('.nav-toggle');
+      const primaryNav = document.getElementById('primary-nav');
+      const siteHeader = document.querySelector('.site-header');
+
+      navToggle.addEventListener('click', () => {
+        const isOpen = siteHeader.classList.toggle('nav-open');
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      // Close menu when a nav link is tapped
+      primaryNav.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          siteHeader.classList.remove('nav-open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Close menu on escape key
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && siteHeader.classList.contains('nav-open')) {
+          siteHeader.classList.remove('nav-open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    </script>
+  </body>
+</html>
